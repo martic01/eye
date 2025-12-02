@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.greeting {
+    background-color: #d4af37;
+    color: #5a3e00;
+}
+
+#change {
+    background-color: #fff1c6;
+}
+
+body {
+    background:
+        radial-gradient(circle at 50% 30%,
+            rgba(212, 175, 55, 0.9) 0%,
+            rgba(184, 147, 45, 0.7) 20%,
+            rgba(150, 117, 30, 0.4) 40%,
+            transparent 70%),
+
+        radial-gradient(circle at 70% 60%,
+            rgba(176, 141, 32, 0.8) 0%,
+            rgba(155, 120, 29, 0.5) 25%,
+            rgba(130, 96, 18, 0.6) 45%,
+            transparent 65%),
+
+        radial-gradient(ellipse at 50% 100%,
+            rgba(120, 90, 20, 0.9) 0%,
+            rgba(100, 75, 18, 0.7) 30%,
+            rgba(80, 60, 14, 0.5) 60%,
+            transparent 90%),
+
+        linear-gradient(180deg,
+            #3e2c06 0%,
+            #4a3510 30%,
+            #2f2208 60%,
+            #1e1604 100%);
+
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    min-height: 100vh;
+}
+
+.app-header {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg,
+            rgba(30, 20, 0, 0.9) 0%,
+            rgba(70, 50, 10, 0.6) 100%);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 215, 0, 0.4);
+}
+
+.app-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(45deg, #ffd700, #ffae00, #ffe49c);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: gradientShift 3s ease infinite;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+.tech-glitch {
+    font-family: 'Courier New', monospace;
+    color: #ffdd66;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    animation: glitch 5s infinite;
+}
+
+@keyframes gradientShift {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+@keyframes glitch {
+    0%, 100% { transform: translateX(0); }
+    5% { transform: translateX(-2px); }
+    10% { transform: translateX(2px); }
+    15% { transform: translateX(0); }
+}
+
+/* ★ GOLD BORDER BOX ★ */
+.box {
+    height: 313px;
+    width: 313px;
+    color: #ffea9d;
+    text-align: center;
+    justify-items: center;
+    align-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+
+    margin: 100px auto 0;
+
+    border-top: 18px groove #ffb300;
+    border-left: 10px dotted #ffe98a;
+    border-right: 10px dashed #ffcf4d;
+    border-bottom: 17px groove #ffdd55;
+
+    border-radius: 70% 0 70% 0;
+
+    rotate: 45deg;
+
+    overflow: hidden;
+}
+
+/* ★ GOLD EYE BACKGROUND ★ */
+.eye {
+    height: 330px;
+    width: 330px;
+    border-radius: inherit;
+    justify-items: center;
+    align-content: center;
+
+    background:
+        linear-gradient(0deg,
+            transparent 40%,
+            rgba(255, 220, 150, 0.35) 45%,
+            transparent 50%),
+        linear-gradient(72deg,
+            transparent 42%,
+            rgba(255, 210, 130, 0.3) 47%,
+            transparent 52%),
+        linear-gradient(216deg,
+            transparent 44%,
+            rgba(255, 190, 90, 0.35) 49%,
+            transparent 54%),
+        linear-gradient(288deg,
+            transparent 36%,
+            rgba(255, 175, 80, 0.28) 41%,
+            transparent 46%),
+
+        radial-gradient(ellipse at center,
+            #fff8e1 0%,
+            #fff3cb 40%,
+            #ffebaf 80%);
+
+    box-shadow:
+        rgba(0, 0, 0, 0.25) 0px -23px 25px inset,
+        rgba(0, 0, 0, 0.22) 0px -36px 30px inset,
+        rgba(0, 0, 0, 0.18) 0px -79px 40px inset,
+        rgba(0, 0, 0, 0.1) 0px 2px 1px,
+        rgba(0, 0, 0, 0.12) 0px 4px 2px,
+        rgba(0, 0, 0, 0.65) 0px 8px 4px,
+        rgba(0, 0, 0, 0.60) 0px 16px 8px,
+        rgba(0, 0, 0, 0.50) 0px 32px 16px;
+
+    overflow: hidden;
+    animation: 10s move2 linear infinite;
+}
+
+@keyframes move2 {
+    0%   { transform: translateY(0); }
+    20%  { transform: translateX(-20px); }
+    40%  { transform: translateY(4px); }
+    60%  { transform: translateY(-30px); }
+    80%  { transform: translateY(0); }
+    100% { transform: translateY(0); }
+}
+
+/* ★ GOLD PUPIL ★ */
+.pupil {
+    transition: .3s;
+    height: 80px;
+    width: 237px;
+    background:
+        radial-gradient(circle at 25% 25%,
+            rgba(255, 255, 255, 0.45) 0%,
+            rgba(255, 255, 255, 0.75) 10%,
+            transparent 20%),
+
+        radial-gradient(circle,
+            #ffd66e 0%,
+            #f7c247 20%,
+            #e8a928 50%,
+            #ffbf3d 80%);
+
+    border-radius: 100%;
+    rotate: 45deg;
+
+    animation: 10s move linear infinite;
+}
+
+@keyframes move {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(0); }
+    75% { transform: translateX(10px); }
+    100% { transform: translateX(0); }
+}
